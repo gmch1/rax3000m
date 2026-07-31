@@ -1,0 +1,4 @@
+f7f11888072a44377296f7097b2d16be921f299393805bfa8f0b9f80bd822fb2  firmware/openwrt-25.12.5-mediatek-filogic-cmcc_rax3000m-nand-ddr4-preloader.bin
+600544c36af4336c227beba97d21d51f761a4f72d960bb199430d1e9fe7e1974  firmware/openwrt-25.12.5-mediatek-filogic-cmcc_rax3000m-nand-ddr4-bl31-uboot.fip
+904c75334ac49ae190cf8e3d6c168e62c801d7966ac8005696cc2830ad8a8c4f  firmware/openwrt-25.12.5-mediatek-filogic-cmcc_rax3000m-initramfs-recovery.itb
+cd194d6ed64f1fa60d1315e9eafa156138c4c58b76817fb22370af26c4946b21  firmware/openwrt-25.12.5-mediatek-filogic-cmcc_rax3000m-squashfs-sysupgrade.itb

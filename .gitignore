@@ -1,0 +1,25 @@
+# Device-specific and sensitive backups
+backup/
+*.img
+*.apk
+*.tar
+*.tar.gz
+Factory.bin
+BL2.bin
+FIP.bin
+u-boot-env.bin
+
+# Local Python/runtime files
+.venv/
+__pycache__/
+*.pyc
+
+# macOS/editor files
+.DS_Store
+*.swp
+*~
+
+# TFTP runtime files
+tftp-root/
+*.log
+*.pid
